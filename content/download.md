@@ -14,7 +14,7 @@ If instead of the iso images, you are looking for the packages that are
 included in the Salix repositories, you can download them through one of
 our [repository mirrors](https://docs.salixos.org/user/repository-mirrors).
 The state of these mirrors can be seen in our 
-[mirror monitor page](http://salixos.org/mirmon.html).
+[mirror monitor page](https://mirmon.salixos.org/).
 
 *Live images are clearly marked as **SalixLive** in this list. All*
 *other iso images are not Live images. They boot into the*
