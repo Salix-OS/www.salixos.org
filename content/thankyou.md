@@ -13,7 +13,7 @@ Please allow for 24h before your name appears in that list, since it is
 updated manually.
 If you would like to have your name link to your website, or add
 any other information about you in that list, you can send an email to
-**vlahavas~at~gmail~dot~com** or send a private message to **gapan** in
+**gapan@salixos.org** or send a private message to **gapan** in
 the forum.
 
 By letting us know your forum username, you will also receive the
