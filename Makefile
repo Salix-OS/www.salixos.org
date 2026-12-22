@@ -1,7 +1,7 @@
 SSH_HOST=salixos.org
-SSH_PORT=22
+SSH_PORT=8022
 SSH_USER=web
-SSH_TARGET_DIR=/srv/www/www.salixos.org
+SSH_TARGET_DIR=/srv/www/salixos.org
 
 HUGO=hugo-0.111.3
 
