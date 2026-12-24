@@ -1,4 +1,5 @@
 # One entry per desktop environment / release. Edit sizes, md5 and links here.
+# "torrent" and "readme" are optional; leave them out if there is none.
 - id: xfce
   image: /img/Xfce.png
   editions:

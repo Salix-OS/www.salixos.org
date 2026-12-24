@@ -7,7 +7,9 @@
     <p>(size: {{ .size }}, md5: <code>{{ .md5 }}</code>)</p>
     <ul>
       <li><a href="{{ .iso }}">download from Sourceforge</a></li>
-      <li><a href="{{ .torrent }}">torrent download</a></li>
+      {{- with .torrent }}
+      <li><a href="{{ . }}">torrent download</a></li>
+      {{- end }}
     </ul>
     {{ with .readme }}<p><em>If you want to transfer the live iso to a USB stick, make sure you read the instructions in this <a href="{{ . }}">README</a>.</em></p>{{ end }}
   </article>
