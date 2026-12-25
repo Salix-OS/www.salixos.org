@@ -1,5 +1,8 @@
 # One entry per desktop environment / release. Edit sizes, md5 and links here.
-# "torrent" and "readme" are optional; leave them out if there is none.
+# "torrent", "comment_before" and "comment_after" are optional; leave them out if
+# there is none.
+# The comments are shown before and after the list of download links.
+# Both are Markdown text: [text](https://...) for links, *text* for italics.
 - id: xfce
   image: /img/Xfce.png
   editions:
@@ -13,7 +16,9 @@
       md5: 5400d0833f56e5abcb2fb7999795ef87
       iso: https://sourceforge.net/projects/salix/files/15.0/salixlive64-xfce-15.0.iso/download
       torrent: https://download.salixos.org/x86_64/15.0/iso/salixlive64-xfce-15.0.torrent
-      readme: https://download.salixos.org/x86_64/15.0/iso/README_SALIXLIVE_INSTALL_ON_USB.TXT
+      comment_after: >-
+        *If you want to transfer the live iso to a USB stick, make sure you read
+        the instructions in this [README](https://download.salixos.org/x86_64/15.0/iso/README_SALIXLIVE_INSTALL_ON_USB.TXT).*
     - title: "Salix Xfce 15.0 (i586/i686, 32-bit)"
       size: 1.4GB
       md5: bbb839c08938f72e547fd3fa9ef121b0
@@ -24,4 +29,6 @@
       md5: a21d9eb701a166313b5967dc4728d681
       iso: https://sourceforge.net/projects/salix/files/15.0/salixlive-xfce-15.0.iso/download
       torrent: https://download.salixos.org/i486/15.0/iso/salixlive-xfce-15.0.torrent
-      readme: https://download.salixos.org/i486/15.0/iso/README_SALIXLIVE_INSTALL_ON_USB.TXT
+      comment_after: >-
+        *If you want to transfer the live iso to a USB stick, make sure you read
+        the instructions in this [README](https://download.salixos.org/i486/15.0/iso/README_SALIXLIVE_INSTALL_ON_USB.TXT).*

@@ -5,13 +5,16 @@
   <article class="edition">
     <h2>{{ .title }}</h2>
     <p>(size: {{ .size }}, md5: <code>{{ .md5 }}</code>)</p>
+    {{- with .comment_before }}
+    <p>{{ . | markdownify }}</p>
+    {{- end }}
     <ul>
       <li><a href="{{ .iso }}">download from Sourceforge</a></li>
       {{- with .torrent }}
       <li><a href="{{ . }}">torrent download</a></li>
       {{- end }}
     </ul>
-    {{ with .readme }}<p><em>If you want to transfer the live iso to a USB stick, make sure you read the instructions in this <a href="{{ . }}">README</a>.</em></p>{{ end }}
+    {{ with .comment_after }}<p>{{ . | markdownify }}</p>{{ end }}
   </article>
   {{ end }}
 </section>
