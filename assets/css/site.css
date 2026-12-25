@@ -60,7 +60,13 @@ pre { padding: 8px; overflow-x: auto; }
 strong, b { color: var(--strong); }
 
 /* Header */
-#header { background: var(--header); color: #fff; padding: 1em; }
+#header { position: relative; background: var(--header); color: #fff; padding: calc(1em + 20px) calc(var(--gutter) + 70px) 1em 1em; }
+#header::before, #header::after { content: ""; position: absolute; top: 0; left: 0; right: 0; height: 24px; background: url(/img/lights-a.svg) repeat-x; pointer-events: none; }
+#header::after { background-image: url(/img/lights-b.svg); animation: lights-twinkle 1.6s steps(1) infinite; }
+@keyframes lights-twinkle { 0% { opacity: 0; } 50% { opacity: 1; } }
+#header .ornament { z-index: 1; position: absolute; top: 0; right: var(--gutter); height: 100%; width: auto; max-height: 110px; transform-origin: top center; animation: ornament-sway 4s ease-in-out infinite alternate; }
+@keyframes ornament-sway { from { transform: rotate(-6deg); } to { transform: rotate(6deg); } }
+@media (prefers-reduced-motion: reduce) { #header .ornament, #header::after { animation: none; } #header::after { opacity: 0; } }
 #header h1 { margin: 0; font-size: 2em; }
 #header .subtitle { margin: 0; font-size: 1.17em; }
 
